@@ -7,3 +7,4 @@ print('Logging added by Coder2')
 
 print('Line by Leader')
 
+print('Logging added from branch')
